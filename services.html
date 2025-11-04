@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Ritz-Carlton</title>
+    <link rel="icon" href="https://cache.marriott.com/content/dam/marriott-digital/rz/global-property-shared/en_us/logo/assets/rz_logo_L.png">   
+    <link rel="stylesheet" href="style.css">
+    <style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0c10;
+  color: #fff;
+}
+
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: url("https://images.unsplash.com/photo-1502920917128-1aa500764ce7") center/cover no-repeat;
+}
+header h1 {
+  font-size: 2rem;
+  margin: 0;
+}
+header p {
+  margin-top: 8px;
+  color: #d1d1d1;
+}
+
+nav {
+  background: #111;
+  padding: 12px;
+  text-align: center;
+}
+nav a {
+  color: #d4af37;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.section {
+  padding: 40px 20px;
+  text-align: center;
+}
+.section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #d4af37;
+}
+
+.services {
+  display: grid;
+  gap: 20px;
+}
+.service-card {
+  background: #1a1c20;
+  padding: 20px;
+  border: 1px solid #2c2e33;
+  border-radius: 10px;
+}
+.service-card h3 {
+  margin: 0 0 10px;
+}
+.service-card p {
+  margin: 0;
+  color: #c9c9c9;
+}
+
+/* Responsive */
+@media(min-width: 700px){
+  .services {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+</style>
+
+    
+
+</head>
+<body>
+
+<header>
+  <h1>World-Class Luxury Services</h1>
+  <p>Exquisite comfort. Unmatched hospitality.</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Rooms</a>
+  <a href="#">Spa</a>
+  <a href="#">Dining</a>
+  <a href="#">Contact</a>
+</nav>
+
+<section class="section">
+  <h2>Our Services</h2>
+
+  <div class="services">
+    <div class="service-card">
+      <h3>Personal Butler</h3>
+      <p>24/7 personalized assistance for every need.</p>
+    </div>
+    <div class="service-card">
+      <h3>Luxury Spa</h3>
+      <p>Relaxing therapies and premium wellness treatments.</p>
+    </div>
+    <div class="service-card">
+      <h3>Fine Dining</h3>
+      <p>Michelin-style global cuisine and private dining.</p>
+    </div>
+    <div class="service-card">
+      <h3>Chauffeur Service</h3>
+      <p>Airport transfers and luxury city tours.</p>
+    </div>
+    <div class="service-card">
+      <h3>Private Events</h3>
+      <p>Elegant events curated by expert planners.</p>
+    </div>
+    <div class="service-card">
+      <h3>Kids Program</h3>
+      <p>Engaging experiences for our youngest guests.</p>
+    </div>
+  </div>
+</section>
+    
+</body>
+</html> 
+    
+    
